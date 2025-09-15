@@ -1,0 +1,125 @@
+/* Reset + default font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Page layout */
+body {
+  display: flex;               
+  flex-direction: column;      
+  justify-content: flex-start; 
+  align-items: center;         
+  min-height: 100vh;
+  background-color: #130e0e;
+  color: white;
+}
+
+/* Header container */
+.page-header {
+  display: flex;
+  flex-direction: column;      
+  align-items: center;         
+  border: 3px solid black;
+  padding: 20px 40px;
+  border-radius: 10px;
+  font-style: italic;
+  color: black;
+  background-color: rgb(121, 24, 43);
+}
+
+/* Navigation links container */
+.nav {
+  display: flex;
+  flex-direction: column;    
+  gap: 20px;                  
+  margin-top: 15px;
+}
+
+/* Navigation links */
+.nav a {
+  display: flex;       
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: transform 0.3s, background 0.3s;
+  font-style: italic;
+}
+
+.nav a:hover {
+  background-color: #e2138c;
+  transform: scale(1.2);
+}
+
+/* Main content wrapper */
+.main-content {
+  width: fit-content;
+  margin: 50px auto;
+  text-align: center;
+}
+
+/* Section backgrounds */
+.main-content .about {
+  background-color: #e2138c;
+}
+.main-content .skills {
+  background-color: aqua;
+}
+.main-content .contact {
+  background-color: aquamarine;
+}
+
+/* Section headings */
+section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* Section container */
+section {
+  padding: 50px 20px;
+}
+
+/* Skills list styles */
+.skills ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.skills li {
+  background: #333;
+  margin: 20px auto;
+  padding: 12px;
+  border-radius: 8px;
+  max-width: fit-content;
+  transition: transform 0.3s, background 0.3s;
+  border: 3px solid rgb(179, 19, 45);
+}
+
+.skills li:hover {
+  transform: scale(1.03);
+  background: #997a89;
+}
+
+/* Contact text */
+.contact p {
+  margin: 10px 0;
+}
+
+/* General section styles */
+.about,
+.skills,
+.contact {
+  border: 3px solid pink;
+  border-radius: 10px;
+  margin: 20px auto;
+  width: fit-content;
+  padding: 10px;
+  font-style: italic;
+  text-decoration: underline dotted #e2138c;
+}
